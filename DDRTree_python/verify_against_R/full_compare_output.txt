@@ -1,0 +1,45 @@
+defaults                            PASS  iterations py/R 4/4    max rel. error 8.2e-13  
+doc_example_1                       PASS  iterations py/R 3/3    max rel. error 2.1e-14  
+doc_example_2                       PASS  iterations py/R 3/3    max rel. error 1.8e-14  
+iris_full                           PASS  iterations py/R 20/20  max rel. error 6.3e-11  
+iris_full_ncenter20                 PASS  iterations py/R 6/6    max rel. error 1.9e-11  
+dimensions_1                        R itself fails (Not a matrix.); Python runs (W (20, 1), Z (1, 120))
+dimensions_3                        PASS  iterations py/R 20/20  max rel. error 1.3e-12  
+dimensions_eq_D                     PASS  iterations py/R 7/7    max rel. error 1.4e-13  
+maxIter_1                           PASS  iterations py/R 1/1    max rel. error 5.5e-13  
+maxIter_2                           PASS  iterations py/R 2/2    max rel. error 5.5e-13  
+maxIter_50_tol_0                    PASS  iterations py/R 50/50  max rel. error 9.3e-13  
+sigma_0.1                           PASS  iterations py/R 20/20  max rel. error 3.0e-12  
+sigma_1                             PASS  iterations py/R 5/5    max rel. error 9.7e-10  
+lambda_1                            PASS  iterations py/R 12/12  max rel. error 1.8e-12  
+lambda_1000                         PASS  iterations py/R 6/6    max rel. error 5.3e-13  
+gamma_1                             PASS  iterations py/R 7/7    max rel. error 8.3e-13  
+gamma_100                           PASS  iterations py/R 9/9    max rel. error 1.3e-12  
+tol_0.1                             PASS  iterations py/R 3/3    max rel. error 1.2e-12  
+ncenter_10                          PASS  iterations py/R 8/8    max rel. error 1.9e-14  
+ncenter_30                          PASS  iterations py/R 8/8    max rel. error 2.2e-13  
+ncenter_eq_N                        R fails; Python fails too: number of cluster centres must lie between 1 and nrow(x)
+verbose                             PASS  iterations py/R 4/4    max rel. error 8.2e-13  
+initial_method                      DIFF  iterations py/R 6/6    max rel. error 2.3e-05  objective=2e-05
+initial_method_args                 PASS  iterations py/R 20/20  max rel. error 9.7e-07  
+gauss_dims3                         PASS  iterations py/R 13/13  max rel. error 1.8e-08  
+big_50x300                          DIFF  iterations py/R 20/20  max rel. error 1.0e+00  Z=2e-05 Y=8e-03 stree=1e+00 R=4e-03 Q=2e-05 objective=5e-05
+big_ncenter50                       PASS  iterations py/R 8/8    max rel. error 2.8e-11  
+duplicate_samples                   PASS  iterations py/R 8/8    max rel. error 8.1e-14  
+ncenter_gt_N                        error case  R: 'Error: ncenters must be greater than or equal to ncol(X)'  |  Python: 'Error: ncenters must be greater than or equal to ncol(X)'
+initial_too_wide                    error case  R: 'The dimension reduction method passed need to return correct dimensions'  |  Python: 'The dimension reduction method passed need to return correct dimensions'
+kmeans iris_full k=3                PASS  max rel. error 7.8e-16  (R iter 2, ifault 0)
+kmeans iris_full k=20               PASS  max rel. error 6.9e-16  (R iter 4, ifault 0)
+kmeans iris_full k=2                PASS  max rel. error 7.0e-16  (R iter 1, ifault 0)
+kmeans ybranch k=7                  PASS  max rel. error 3.0e-15  (R iter 2, ifault 0)
+kmeans ybranch k=30                 PASS  max rel. error 2.7e-15  (R iter 3, ifault 0)
+kmeans big k=50                     PASS  max rel. error 6.5e-16  (R iter 7, ifault 0)
+kmeans big k=4                      PASS  max rel. error 7.2e-16  (R iter 2, ifault 0)
+kmeans gauss k=12                   PASS  max rel. error 2.5e-15  (R iter 4, ifault 0)
+kmeans lowdim k=5                   PASS  max rel. error 2.1e-15  (R iter 3, ifault 0)
+sqdist_R                            PASS  max rel. error 1.6e-15
+pca_projection_R (full eigen, L=6)  PASS  max rel. error 6.6e-15
+pca_projection_R (irlba, L=2)       DIFF  max rel. error 5.3e-02
+pca_projection_R (irlba, L=3)       DIFF  max rel. error 5.1e-01
+get_major_eigenvalue (norm, L=6)    PASS  max rel. error 1.6e-16
+get_major_eigenvalue (irlba, L=2)   DIFF  max rel. error 2.2e-02

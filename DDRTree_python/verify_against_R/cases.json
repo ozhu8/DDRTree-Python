@@ -1,0 +1,231 @@
+{
+ "cases": {
+  "defaults": [
+   "ybranch",
+   {}
+  ],
+  "doc_example_1": [
+   "iris_doc",
+   {
+    "dimensions": 2,
+    "maxIter": 5,
+    "sigma": 0.01,
+    "lambda_": 1,
+    "ncenter": 3,
+    "param_gamma": 10,
+    "tol": 0.01
+   }
+  ],
+  "doc_example_2": [
+   "iris_doc",
+   {
+    "dimensions": 2,
+    "maxIter": 5,
+    "sigma": 0.001,
+    "lambda_": 1,
+    "ncenter": null,
+    "param_gamma": 10,
+    "tol": 0.01
+   }
+  ],
+  "iris_full": [
+   "iris_full",
+   {}
+  ],
+  "iris_full_ncenter20": [
+   "iris_full",
+   {
+    "ncenter": 20
+   }
+  ],
+  "dimensions_1": [
+   "ybranch",
+   {
+    "dimensions": 1
+   }
+  ],
+  "dimensions_3": [
+   "ybranch",
+   {
+    "dimensions": 3
+   }
+  ],
+  "dimensions_eq_D": [
+   "lowdim",
+   {
+    "dimensions": 2
+   }
+  ],
+  "maxIter_1": [
+   "ybranch",
+   {
+    "maxIter": 1
+   }
+  ],
+  "maxIter_2": [
+   "ybranch",
+   {
+    "maxIter": 2
+   }
+  ],
+  "maxIter_50_tol_0": [
+   "ybranch",
+   {
+    "maxIter": 50,
+    "tol": 0
+   }
+  ],
+  "sigma_0.1": [
+   "ybranch",
+   {
+    "sigma": 0.1
+   }
+  ],
+  "sigma_1": [
+   "ybranch",
+   {
+    "sigma": 1
+   }
+  ],
+  "lambda_1": [
+   "ybranch",
+   {
+    "lambda_": 1
+   }
+  ],
+  "lambda_1000": [
+   "ybranch",
+   {
+    "lambda_": 1000
+   }
+  ],
+  "gamma_1": [
+   "ybranch",
+   {
+    "param_gamma": 1
+   }
+  ],
+  "gamma_100": [
+   "ybranch",
+   {
+    "param_gamma": 100
+   }
+  ],
+  "tol_0.1": [
+   "ybranch",
+   {
+    "tol": 0.1
+   }
+  ],
+  "ncenter_10": [
+   "ybranch",
+   {
+    "ncenter": 10
+   }
+  ],
+  "ncenter_30": [
+   "ybranch",
+   {
+    "ncenter": 30
+   }
+  ],
+  "ncenter_eq_N": [
+   "ybranch",
+   {
+    "ncenter": 120
+   }
+  ],
+  "verbose": [
+   "ybranch",
+   {
+    "verbose": true
+   }
+  ],
+  "initial_method": [
+   "ybranch",
+   {
+    "initial_method": "reverse_features"
+   }
+  ],
+  "initial_method_args": [
+   "ybranch",
+   {
+    "initial_method": "cols_from",
+    "start": 3
+   }
+  ],
+  "gauss_dims3": [
+   "gauss",
+   {
+    "dimensions": 3,
+    "sigma": 0.01
+   }
+  ],
+  "big_50x300": [
+   "big",
+   {}
+  ],
+  "big_ncenter50": [
+   "big",
+   {
+    "ncenter": 50
+   }
+  ],
+  "duplicate_samples": [
+   "duplicates",
+   {}
+  ]
+ },
+ "errors": {
+  "ncenter_gt_N": [
+   "gauss",
+   {
+    "ncenter": 61
+   }
+  ],
+  "initial_too_wide": [
+   "gauss",
+   {
+    "initial_method": "too_wide"
+   }
+  ]
+ },
+ "kmeans": [
+  [
+   "iris_full",
+   3
+  ],
+  [
+   "iris_full",
+   20
+  ],
+  [
+   "iris_full",
+   2
+  ],
+  [
+   "ybranch",
+   7
+  ],
+  [
+   "ybranch",
+   30
+  ],
+  [
+   "big",
+   50
+  ],
+  [
+   "big",
+   4
+  ],
+  [
+   "gauss",
+   12
+  ],
+  [
+   "lowdim",
+   5
+  ]
+ ]
+}
